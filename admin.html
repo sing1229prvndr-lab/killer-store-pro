@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Admin Panel</title>
+<script src="admin.js"></script>
+</head>
+<body>
+<h1>Admin Panel - KILLER STORE PRO</h1>
+
+<h3>Add Game/Product</h3>
+<label>Game Name:</label>
+<input id="gameName" placeholder="BGMI or Free Fire"><br>
+<label>Product Name:</label>
+<input id="productName" placeholder="UC 60"><br>
+<label>Price:</label>
+<input id="productPrice" type="number" placeholder="60"><br>
+<label>Codes (comma separated):</label>
+<input id="productCodes" placeholder="CODE1,CODE2"><br>
+<button onclick="addProduct()">Add Product</button>
+
+<h3>Products List</h3>
+<div id="productsList"></div>
+
+<h3>Orders List</h3>
+<div id="ordersList"></div>
+
+</body>
+</html>

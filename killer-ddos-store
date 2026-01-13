@@ -1,0 +1,9 @@
+killer-store-pro/
+│
+├── index.html       ← Home + Games + Price list + Modal/Payment
+├── style.css        ← Dark Neon UI + Responsive + Animations
+├── script.js        ← Dynamic Products + Modal + Price List + Auto Delivered Codes
+├── login.html       ← Admin Login (KILLERDDOS / @KILLERDDOS123)
+├── admin.html       ← Admin Panel: Add/Edit/Delete Games & Prices + Orders
+├── admin.js         ← Admin panel logic (add/edit/delete + orders)
+└── README.md        ← Optional instructions / description
